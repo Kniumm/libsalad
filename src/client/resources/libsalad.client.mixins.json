@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "kniumm.libsalad.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ChestRendererMixin",
+		"ChestRenderStateMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
